@@ -1,6 +1,6 @@
 {
   "name": "@bonniernews/gcp-push-metrics",
-  "version": "4.4.0",
+  "version": "5.0.0",
   "description": "Push custom metrics to Google Cloud Monitoring.",
   "main": "index.js",
   "type": "module",
@@ -24,20 +24,21 @@
     "url": "https://github.com/BonnierNews/gcp-push-metrics/issues"
   },
   "engines": {
-    "node": ">=18.18"
+    "node": ">=22"
   },
   "homepage": "https://github.com/BonnierNews/gcp-push-metrics#readme",
   "devDependencies": {
-    "@bonniernews/eslint-config": "^1.2.0",
+    "@bonniernews/eslint-config": "^3.1.0",
     "chai": "^5.1.0",
-    "eslint": "^8.0.0",
-    "mocha": "^10.4.0",
+    "eslint": "^9.39.5",
+    "mocha": "^12.0.3",
     "nock": "^13.5.4",
     "rollup": "^4.22.4",
-    "sinon": "^17.0.1"
+    "sinon": "^17.0.1",
+    "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@google-cloud/monitoring": "5.4.0"
+    "@google-cloud/monitoring": "6.2.0"
   },
   "files": [
     "README.md",

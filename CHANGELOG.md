@@ -1,4 +1,8 @@
 # Changelog
+## 5.0.0
+- Bumped @google-cloud/monitoring to 6.2.0, which removes the rimraf, glob and minimatch dependencies from production installs
+- Breaking change: Require node version >=22
+
 ## 4.4.0
 - Bumped @google-cloud/monitoring to 5.4.0
 
