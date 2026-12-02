@@ -24,7 +24,7 @@
     "url": "https://github.com/BonnierNews/gcp-push-metrics/issues"
   },
   "engines": {
-    "node": ">=18.18"
+    "node": ">=22"
   },
   "homepage": "https://github.com/BonnierNews/gcp-push-metrics#readme",
   "devDependencies": {
@@ -38,7 +38,7 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@google-cloud/monitoring": "5.4.0"
+    "@google-cloud/monitoring": "6.2.0"
   },
   "files": [
     "README.md",
